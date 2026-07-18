@@ -1,0 +1,15 @@
+[project]
+name = "local-devops-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "deepeval>=4.1.1",
+    "langchain>=1.3.14",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.2.9",
+    "pytest>=9.1.1",
+]
